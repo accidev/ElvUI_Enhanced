@@ -6,6 +6,7 @@
 ## SavedVariables: EnhancedDB, EnhancedRuletteDB
 ## SavedVariablesPerCharacter: EnhancedRuletteCharDB
 ## RequiredDeps: ElvUI
+## OptionalDeps: !InnK-Libs
 ## DefaultState: Enabled
 ## X-Sirus-Update: https://github.com/fxpw/ElvUI_Enhanced/tree/master
 
